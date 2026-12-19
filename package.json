@@ -1,0 +1,14 @@
+{
+  "name": "grandmasters-gambit-multiplayer",
+  "version": "1.0.0",
+  "description": "Multiplayer chess with absurd secret twists",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
